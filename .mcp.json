@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "setmetric": {
+      "type": "http",
+      "url": "https://setmetric.petrstack.com/mcp"
+    }
+  }
+}

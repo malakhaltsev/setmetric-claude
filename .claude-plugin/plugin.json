@@ -1,0 +1,13 @@
+{
+  "name": "setmetric",
+  "displayName": "SetMetric",
+  "version": "0.1.0",
+  "description": "Review synced strength workouts, compare recorded sets over time, and save dated workout plans to SetMetric.",
+  "author": {
+    "name": "Petr Malakhaltsev",
+    "url": "https://setmetric.petrstack.com/"
+  },
+  "homepage": "https://setmetric.petrstack.com/",
+  "license": "LicenseRef-SetMetric",
+  "privacyPolicyUrl": "https://setmetric.petrstack.com/privacy"
+}
