@@ -1,13 +1,28 @@
 {
   "name": "setmetric",
   "displayName": "SetMetric",
-  "version": "0.1.0",
-  "description": "Review synced strength workouts, compare recorded sets over time, and save dated workout plans to SetMetric.",
+  "version": "0.1.1",
+  "description": "See what you lifted last time, compare weights and reps across sessions, and save your next workout plan to SetMetric for iPhone.",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "strength training",
+    "workout planner",
+    "gym log",
+    "weightlifting",
+    "exercise progress",
+    "workout history",
+    "sets and reps",
+    "iPhone"
+  ],
   "author": {
     "name": "Petr Malakhaltsev",
     "url": "https://setmetric.petrstack.com/"
   },
   "homepage": "https://setmetric.petrstack.com/",
+  "repository": "https://github.com/malakhaltsev/setmetric-claude",
   "license": "LicenseRef-SetMetric",
-  "privacyPolicyUrl": "https://setmetric.petrstack.com/privacy"
+  "documentationUrl": "https://setmetric.petrstack.com/connect-claude",
+  "supportUrl": "https://setmetric.petrstack.com/support",
+  "privacyPolicyUrl": "https://setmetric.petrstack.com/privacy",
+  "termsOfServiceUrl": "https://setmetric.petrstack.com/terms"
 }
