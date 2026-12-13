@@ -13,7 +13,7 @@ Saving adds a new planned workout. Review its date, exercises, and targets on yo
 ## Connect your account
 
 1. On your iPhone, sign in to SetMetric with Apple and enable server sync for the workouts you want to use. You need an active SetMetric subscription or eligible trial.
-2. Open [SetMetric in Claude](https://claude.ai/customize/plugins/id/d5d6f7c2-ac2c-466c-82c6-7d9d9580c05c%40anthropic-plugin-directory?via=directory). Install the plugin and connect **SetMetric** in the **Connectors** tab. If your organization manages connectors, an administrator may need to enable it first.
+2. Install **SetMetric** from Claude’s plugin directory and connect **SetMetric** in the **Connectors** tab. If your organization manages connectors, an administrator may need to enable it first.
 3. Sign in with the same Apple account and review the permissions. Allow access only if you want Claude to use the listed data and actions.
 
 [Read the SetMetric setup guide for Claude](https://setmetric.petrstack.com/connect-claude)
